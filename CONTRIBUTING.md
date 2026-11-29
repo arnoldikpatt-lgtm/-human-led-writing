@@ -1,0 +1,3 @@
+# Contributing
+
+Open an issue describing a reproducible problem using synthetic or authorized material. Include version, host/model if known, mode, expected behavior, actual behavior, and whether a stage was skipped. Do not submit private assessment content or identifiable writing. For changes: update the relevant reference or procedure; add a regression case; run local tests; document model and human evaluations separately; update CHANGELOG. Do not change author assistance restrictions to improve a score. Changes that materially alter routing, data collection or assessment policy require explicit maintainer review. Contributions are subject to the project license; only submit work you have permission to license.

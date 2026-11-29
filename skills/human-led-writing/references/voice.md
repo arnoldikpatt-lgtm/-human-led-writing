@@ -1,0 +1,7 @@
+# Voice and editing adapter
+
+Capture the author's register, sentence rhythm, vocabulary, recurring expressions, preferred spelling, punctuation, and explicit prohibitions. Use actual samples when available. Do not assume all writers share the project creator's preferences. Preserve uncertainty, humor, dialect, technical vocabulary and purposeful repetition when appropriate.
+
+Local voice pass: read the entire authorized text; remove needless generic wording and redundant setup; keep useful specificity; vary rhythm only when it improves clarity; read again against the original claims. Distinguish copyediting from developmental editing. Avoid over-polishing and do not introduce fake errors or experiences. Never claim that editing makes prohibited assistance permissible or that it will evade a detector.
+
+Optional upstream skill: https://github.com/blader/humanizer/blob/main/SKILL.md (observed metadata version 4.0.0, MIT, on 2026-11-29). The upstream file is not bundled and no exact commit is pinned in v1.0.0. Before activating it in a particular deployment, the operator should review its license and instructions, record an immutable commit SHA, and confirm that its rules do not conflict with assessment or author constraints. Use its voice-editing function only after substantive work. The core workflow does not depend on it. Record whether local editing or the external skill was used. Do not claim an external invocation if none occurred.
